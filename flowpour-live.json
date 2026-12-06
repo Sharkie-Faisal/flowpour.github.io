@@ -38,6 +38,8 @@
     { "key": "review_after_level", "value": "8" },
     { "key": "review_min_days", "value": "90" },
 
+    { "key": "target_fps", "value": "60" },
+
     { "key": "agent_note", "value": "" },
 
     { "key": "maintenance_mode", "value": "false" }
